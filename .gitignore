@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated preprocessing bundles can exceed GitHub's regular file size limit.
+preprocessed/*.pkl
+
+# Raw trajectory datasets are distributed separately via Mendeley Data.
+data/*
+!data/.gitkeep
+
+# Generated figures.
+results/figures/
+
+# Local environment files.
+.env
+.venv/
+venv/
