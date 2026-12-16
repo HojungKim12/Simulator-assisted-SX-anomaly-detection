@@ -42,7 +42,7 @@ working_directory/
 
 ## Data
 
-Use the **36-scenario release** of the [companion dataset on Mendeley Data](https://doi.org/10.17632/ygcbs22yd4.2). Look for seven PKLs and the `checkpoints/` folder. Use the code and data from the same revision. The neural evaluation notebooks check the supplied weights against the SHA-256 hashes for this release.
+Use the **36-scenario release** of the [companion dataset on Mendeley Data](https://doi.org/10.17632/ygcbs22yd4.3). Look for seven PKLs and the `checkpoints/` folder. Use the code and data from the same revision. The neural evaluation notebooks check the supplied weights against the SHA-256 hashes for this release.
 
 Place the extracted `SX_dataset` folder and the GitHub repository in the same parent directory. The code folder may have any name, including the `-main` suffix added to a GitHub download. Keep the data folder named `SX_dataset` and open each notebook from its own folder. With this layout, all 12 notebooks locate the data automatically.
 
